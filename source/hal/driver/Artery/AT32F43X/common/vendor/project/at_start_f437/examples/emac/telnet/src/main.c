@@ -1,0 +1,76 @@
+/**
+  **************************************************************************
+  * @file     main.c
+  * @brief    main program
+  **************************************************************************
+  *
+  * Copyright (c) 2025, Artery Technology, All rights reserved.
+  * SPDX-License-Identifier: BSD-3-Clause
+  *
+  **************************************************************************
+  */
+
+#include "at32f435_437_board.h"
+#include "at32f435_437_clock.h"
+#include "at32_emac.h"
+#include "netconf.h"
+#include "telnet.h"
+
+/** @addtogroup AT32F437_periph_examples
+  * @{
+  */
+
+/** @addtogroup 437_EMAC_telnet EMAC_telnet
+  * @{
+  */
+
+#define DELAY                            100
+#define FAST                             1
+#define SLOW                             4
+
+uint8_t g_speed = FAST;
+volatile uint32_t local_time = 0;
+
+/**
+  * @brief  main function.
+  * @param  none
+  * @retval none
+  */
+int main(void)
+{
+  error_status status;
+  system_clock_config();
+
+  at32_board_init();
+  
+  uart_print_init(115200);
+
+  nvic_priority_group_config(NVIC_PRIORITY_GROUP_4);
+
+  delay_init();
+
+  status = emac_system_init();
+
+  while(status == ERROR);
+
+  tcpip_stack_init();
+
+  helloworld_init();
+
+  while(1)
+  {
+    /* lwip receive handle */
+    lwip_rx_loop_handler();
+    
+    /*timeout handle*/
+    lwip_periodic_handle(local_time);
+  }
+}
+
+/**
+  * @}
+  */
+
+/**
+  * @}
+  */
