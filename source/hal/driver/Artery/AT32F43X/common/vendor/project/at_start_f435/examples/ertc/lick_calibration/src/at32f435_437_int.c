@@ -1,0 +1,155 @@
+/**
+  **************************************************************************
+  * @file     at32f435_437_int.c
+  * @brief    main interrupt service routines.
+  **************************************************************************
+  *
+  * Copyright (c) 2025, Artery Technology, All rights reserved.
+  * SPDX-License-Identifier: BSD-3-Clause
+  *
+  **************************************************************************
+  */
+
+/* includes ------------------------------------------------------------------*/
+#include "at32f435_437_int.h"
+#include "at32f435_437_board.h"
+
+/** @addtogroup AT32F435_periph_examples
+  * @{
+  */
+
+/** @addtogroup 435_ERTC_lick_calibration
+  * @{
+  */
+
+extern __IO uint32_t period_value;
+extern __IO uint32_t capture_number;
+uint16_t tmp_c4[2] = {0, 0};
+
+/**
+  * @brief  this function handles nmi exception.
+  * @param  none
+  * @retval none
+  */
+void NMI_Handler(void)
+{
+}
+
+/**
+  * @brief  this function handles hard fault exception.
+  * @param  none
+  * @retval none
+  */
+void HardFault_Handler(void)
+{
+  /* go to infinite loop when hard fault exception occurs */
+  while(1)
+  {
+  }
+}
+
+/**
+  * @brief  this function handles memory manage exception.
+  * @param  none
+  * @retval none
+  */
+void MemManage_Handler(void)
+{
+  /* go to infinite loop when memory manage exception occurs */
+  while(1)
+  {
+  }
+}
+
+/**
+  * @brief  this function handles bus fault exception.
+  * @param  none
+  * @retval none
+  */
+void BusFault_Handler(void)
+{
+  /* go to infinite loop when bus fault exception occurs */
+  while(1)
+  {
+  }
+}
+
+/**
+  * @brief  this function handles usage fault exception.
+  * @param  none
+  * @retval none
+  */
+void UsageFault_Handler(void)
+{
+  /* go to infinite loop when usage fault exception occurs */
+  while(1)
+  {
+  }
+}
+
+/**
+  * @brief  this function handles svcall exception.
+  * @param  none
+  * @retval none
+  */
+void SVC_Handler(void)
+{
+}
+
+/**
+  * @brief  this function handles debug monitor exception.
+  * @param  none
+  * @retval none
+  */
+void DebugMon_Handler(void)
+{
+}
+
+/**
+  * @brief  this function handles pendsv_handler exception.
+  * @param  none
+  * @retval none
+  */
+void PendSV_Handler(void)
+{
+}
+
+/**
+  * @brief  this function handles systick handler.
+  * @param  none
+  * @retval none
+  */
+void SysTick_Handler(void)
+{
+}
+
+/**
+  * @brief  this function handles tmr5 global interrupt request.
+  * @param  none
+  * @retval none
+  */
+void TMR5_GLOBAL_IRQHandler(void)
+{
+  if (tmr_interrupt_flag_get(TMR5, TMR_C4_FLAG) != RESET)
+  {
+    /* get the input capture value */
+    tmp_c4[capture_number++] = tmr_channel_value_get(TMR5, TMR_SELECT_CHANNEL_4);
+
+    /* clear c4 interrupt pending bit */
+    tmr_flag_clear(TMR5, TMR_C4_FLAG);
+
+    if (capture_number >= 2)
+    {
+      /* compute the period length */
+      period_value = (uint16_t)(0xFFFF - tmp_c4[0] + tmp_c4[1] + 1);
+    }
+  }
+}
+
+/**
+  * @}
+  */
+
+/**
+  * @}
+  */
