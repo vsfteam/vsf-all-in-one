@@ -2881,22 +2881,21 @@ extern vsf_err_t __vsf_eda_set_priority(vsf_eda_t *pthis, vsf_prio_t prio);
 VSF_CAL_SECTION(".text.vsf.kernel.__vsf_eda_set_base_priority")
 /**
  * \~english
- * @brief Set the base priority of an eda dynamically
+ * @brief Set both the base and effective priority of an eda dynamically
  * @param[in] pthis: a pointer to structure @ref vsf_eda_t
- * @param[in] prio: the new base priority
+ * @param[in] prio: the new base and effective priority
  * @return vsf_err_t: always VSF_ERR_NONE
  *
  * @note Internal use only. Explicit priority requests use this interface;
- * the effective priority is raised to the requested base priority, while any
- * active mutex inheritance boost is preserved.
+ * mutex priority inheritance uses __vsf_eda_set_priority and keeps the base.
  * \~chinese
- * @brief 动态设置 eda 的基础优先级
+ * @brief 动态设置 eda 的基础优先级和实际优先级
  * @param[in] pthis: 指向结构体 @ref vsf_eda_t 的指针
- * @param[in] prio: 新的基础优先级
+ * @param[in] prio: 新的基础优先级和实际优先级
  * @return vsf_err_t: 始终返回 VSF_ERR_NONE
  *
- * @note 仅供内部使用。显式优先级请求使用本接口；实际优先级会提升至请求的
- * 基础优先级，同时保留有效的互斥锁继承提升。
+ * @note 仅供内部使用。显式优先级请求使用本接口；互斥锁优先级继承使用
+ * __vsf_eda_set_priority 并保留基础优先级。
  */
 extern vsf_err_t __vsf_eda_set_base_priority(vsf_eda_t *pthis, vsf_prio_t prio);
 #   endif

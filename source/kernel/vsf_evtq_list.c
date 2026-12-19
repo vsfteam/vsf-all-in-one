@@ -86,17 +86,7 @@ static vsf_err_t __vsf_eda_set_priority_ex(vsf_eda_t *pthis, vsf_prio_t priority
 
     vsf_protect_t orig = vsf_protect_int();
         if (set_base) {
-            vsf_prio_t base_priority = priority;
-            if (pthis->flag.state.is_new_prio) {
-                if (    (pthis->new_priority > pthis->priority)
-                    &&  (pthis->new_priority > priority)) {
-                    priority = pthis->new_priority;
-                }
-            } else if ( (pthis->cur_priority > pthis->priority)
-                    &&  (pthis->cur_priority > priority)) {
-                priority = pthis->cur_priority;
-            }
-            pthis->priority = base_priority;
+            pthis->priority = priority;
         }
         if ((pthis->cur_priority != priority) || pthis->flag.state.is_new_prio) {
             vsf_evtq_t *evtq = __vsf_os_evtq_get((vsf_prio_t)pthis->cur_priority);
