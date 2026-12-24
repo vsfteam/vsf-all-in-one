@@ -1,0 +1,100 @@
+/**
+  **************************************************************************
+  * @file     main.c
+  * @brief    main program
+  **************************************************************************
+  *
+  * Copyright (c) 2025, Artery Technology, All rights reserved.
+  * SPDX-License-Identifier: BSD-3-Clause
+  *
+  **************************************************************************
+  */
+
+/* includes */
+#include "at32f435_437_board.h"
+#include "at32f435_437_clock.h"
+
+/** @addtogroup AT32F435_periph_examples
+  * @{
+  */
+
+/** @addtogroup 435_GPIO_io_toggle GPIO_io_toggle
+  * @{
+  */
+
+/**
+  * @brief  pa.01 gpio configuration.
+  * @param  none
+  * @retval none
+  */
+void gpio_config(void)
+{
+  gpio_init_type gpio_init_struct;
+
+  /* enable the gpioa clock */
+  crm_periph_clock_enable(CRM_GPIOA_PERIPH_CLOCK, TRUE);
+
+  /* set default parameter */
+  gpio_default_para_init(&gpio_init_struct);
+
+  /* configure the gpio */
+  gpio_init_struct.gpio_drive_strength = GPIO_DRIVE_STRENGTH_STRONGER;
+  gpio_init_struct.gpio_out_type  = GPIO_OUTPUT_PUSH_PULL;
+  gpio_init_struct.gpio_mode = GPIO_MODE_OUTPUT;
+  gpio_init_struct.gpio_pins = GPIO_PINS_1;
+  gpio_init_struct.gpio_pull = GPIO_PULL_NONE;
+  gpio_init(GPIOA, &gpio_init_struct);
+}
+
+/**
+  * @brief  main function.
+  * @param  none
+  * @retval none
+  */
+int main(void)
+{
+  system_clock_config();
+
+  gpio_config();
+
+  while(1)
+  {
+    /* set pa.01 */
+    GPIOA->scr = GPIO_PINS_1;
+    /* reset pa.01 */
+    GPIOA->clr = GPIO_PINS_1;
+
+    /* set pa.01 */
+    GPIOA->scr = GPIO_PINS_1;
+    /* reset pa.01 */
+    GPIOA->clr = GPIO_PINS_1;
+
+    /* set pa.01 */
+    GPIOA->scr = GPIO_PINS_1;
+    /* reset pa.01 */
+    GPIOA->clr = GPIO_PINS_1;
+
+    /* set pa.01 */
+    GPIOA->scr = GPIO_PINS_1;
+    /* reset pa.01 */
+    GPIOA->clr = GPIO_PINS_1;
+
+    /* set pa.01 */
+    GPIOA->scr = GPIO_PINS_1;
+    /* reset pa.01 */
+    GPIOA->clr = GPIO_PINS_1;
+
+    /* set pa.01 */
+    GPIOA->scr = GPIO_PINS_1;
+    /* reset pa.01 */
+    GPIOA->clr = GPIO_PINS_1;
+  }
+}
+
+/**
+  * @}
+  */
+
+/**
+  * @}
+  */
