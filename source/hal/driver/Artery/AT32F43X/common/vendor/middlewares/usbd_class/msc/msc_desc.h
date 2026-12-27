@@ -1,0 +1,71 @@
+/**
+  **************************************************************************
+  * @file     msc_desc.h
+  * @brief    usb msc descriptor header file
+  **************************************************************************
+  *
+  * Copyright (c) 2025, Artery Technology, All rights reserved.
+  * SPDX-License-Identifier: BSD-3-Clause
+  *
+  **************************************************************************
+  */
+
+/* define to prevent recursive inclusion -------------------------------------*/
+#ifndef __MSC_DESC_H
+#define __MSC_DESC_H
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+#include "msc_class.h"
+#include "usbd_core.h"
+
+/** @addtogroup AT32F435_437_middlewares_usbd_class
+  * @{
+  */
+
+/** @addtogroup USB_msc_desc
+  * @{
+  */
+
+/** @defgroup USB_msc_desc_definition
+  * @{
+  */
+
+#define MSC_BCD_NUM                          0x0110
+
+#define USBD_MSC_VENDOR_ID                   0x2E3C
+#define USBD_MSC_PRODUCT_ID                  0x5720
+
+#define USBD_MSC_CONFIG_DESC_SIZE            32
+#define USBD_MSC_SIZ_STRING_LANGID           4
+#define USBD_MSC_SIZ_STRING_SERIAL           0x1A
+
+#define USBD_MSC_DESC_MANUFACTURER_STRING    "Artery"
+#define USBD_MSC_DESC_PRODUCT_STRING         "AT32 Mass Storage"
+#define USBD_MSC_DESC_CONFIGURATION_STRING   "Mass Storage Config"
+#define USBD_MSC_DESC_INTERFACE_STRING       "Mass Storage Interface"
+
+#define         MCU_ID1                   (0x1FFFF7E8)
+#define         MCU_ID2                   (0x1FFFF7EC)
+#define         MCU_ID3                   (0x1FFFF7F0)
+
+extern usbd_desc_handler msc_desc_handler;
+
+/**
+  * @}
+  */
+
+/**
+  * @}
+  */
+
+/**
+  * @}
+  */
+#ifdef __cplusplus
+}
+#endif
+
+#endif

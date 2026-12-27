@@ -1,0 +1,103 @@
+/**
+  **************************************************************************
+  * @file     cdc_class.h
+  * @brief    usb cdc class file
+  **************************************************************************
+  *
+  * Copyright (c) 2025, Artery Technology, All rights reserved.
+  * SPDX-License-Identifier: BSD-3-Clause
+  *
+  **************************************************************************
+  */
+
+ /* define to prevent recursive inclusion -------------------------------------*/
+#ifndef __CDC_CLASS_H
+#define __CDC_CLASS_H
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+#include "usb_std.h"
+#include "usbd_core.h"
+
+/** @addtogroup AT32F435_437_middlewares_usbd_class
+  * @{
+  */
+
+/** @addtogroup USB_cdc_class
+  * @{
+  */
+
+/** @defgroup USB_cdc_class_definition
+  * @{
+  */
+
+/**
+  * @brief usb cdc use endpoint define
+  */
+#define USBD_CDC_INT_EPT                 0x82
+#define USBD_CDC_BULK_IN_EPT             0x81
+#define USBD_CDC_BULK_OUT_EPT            0x01
+
+/**
+  * @brief usb cdc in and out max packet size define
+  */
+#define USBD_CDC_IN_MAXPACKET_SIZE        0x40
+#define USBD_CDC_OUT_MAXPACKET_SIZE       0x40
+#define USBD_CDC_CMD_MAXPACKET_SIZE       0x08
+
+/**
+  * @}
+  */
+
+/** @defgroup USB_cdc_class_exported_types
+  * @{
+  */
+
+/**
+  * @brief usb cdc class struct
+  */
+typedef struct
+{
+  uint32_t alt_setting;
+  uint8_t g_rx_buff[USBD_CDC_OUT_MAXPACKET_SIZE];
+  uint8_t g_cmd[USBD_CDC_CMD_MAXPACKET_SIZE];
+  uint8_t g_req;
+  uint16_t g_len, g_rxlen;
+  __IO uint8_t g_tx_completed, g_rx_completed;
+  linecoding_type linecoding;
+}cdc_struct_type;
+
+
+/**
+  * @}
+  */
+
+/** @defgroup USB_cdc_class_exported_functions
+  * @{
+  */
+extern usbd_class_handler cdc_class_handler;
+uint16_t usb_vcp_get_rxdata(void *udev, uint8_t *recv_data);
+error_status usb_vcp_send_data(void *udev, uint8_t *send_data, uint16_t len);
+
+/**
+  * @}
+  */
+
+/**
+  * @}
+  */
+
+/**
+  * @}
+  */
+#ifdef __cplusplus
+}
+#endif
+
+#endif
+
+
+
+
