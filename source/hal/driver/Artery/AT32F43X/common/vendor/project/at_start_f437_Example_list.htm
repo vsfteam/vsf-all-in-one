@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>at_start_f437 Example list</title></head>
+<body lang="ZH-CN">
+<table class=MsoNormalTable border=0 cellspacing=0 cellpadding=0 style="table-layout:auto;border-collapse:collapse">
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:12.0pt;font-family:仿宋;color:black;font-weight:bold">编号</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:12.0pt;font-family:仿宋;color:black;font-weight:bold">模块名称</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:12.0pt;font-family:仿宋;color:black;font-weight:bold">Examples名称</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:12.0pt;font-family:仿宋;color:black;font-weight:bold">Examples功能描述</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">1</td>
+<td rowspan="1" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">acc</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">calibration</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">ACC校准HICK</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">2</td>
+<td rowspan="19" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">adc</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">combine_mode_ordinary_shift_twoslave_dma3</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">ADC主从模式之普通位移模式，配置双从机，使用DMA模式3传输转换数据</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">3</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">combine_mode_ordinary_shift_twoslave_dma4</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">ADC主从模式之普通位移模式，配置双从机，使用DMA模式4传输转换数据</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">4</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">combine_mode_ordinary_smlt_oneslave_dma2</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">ADC主从模式之普通同时模式，配置单从机，使用DMA模式2传输转换数据</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">5</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">combine_mode_ordinary_smlt_oneslave_edma</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">ADC主从模式之普通同时模式，配置单从机，使用EDMA模式2传输转换数据</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">6</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">combine_mode_ordinary_smlt_twoslave_dma1</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">ADC主从模式之普通同时模式，配置双从机，使用DMA模式1传输转换数据</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">7</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">combine_mode_ordinary_smlt_twoslave_dma5</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">ADC主从模式之普通同时模式，配置双从机，使用DMA模式5传输转换数据</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">8</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">combine_mode_preempt_interltrig_twoslave</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">ADC主从模式之抢占交错触发模式，配置双从机</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">9</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">conversion_abort</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">ADC转换中止功能</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">10</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">current_vref_value_check</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">ADC检测Vref+电压</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">11</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">edma_double_buffer</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">ADC转换数据通过EDMA自动实现双Buffer存储</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">12</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">exint_trigger_partitioned</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">ADC分割模式下使用EXINTT触发转换</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">13</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">internal_temperature_sensor</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">ADC使用内部温度传感器</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">14</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">ordinary_preempt_oversampling</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">ADC普通及抢占通道的过采样功能</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">15</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">repeat_conversion_loop_transfer</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">ADC反复转换时使用DMA的循环模式传输数据</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">16</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">resolution_6bit</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">ADC使用6位转换分辨率</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">17</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">tmr_trigger_automatic_preempted</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">ADC使用TMR触发普通转换结合抢占自动转换</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">18</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">use_polling_get_conversion_data</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">ADC使用查询方式获取普通通道转换数据</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">19</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">vbat_monitor</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">ADC检测电池电压</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">20</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">voltage_monitoring</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">ADC电压监测</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">21</td>
+<td rowspan="3" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">can</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">communication_mode</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">CAN通讯模式的使用</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">22</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">filter</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">CAN接收过滤器的使用</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">23</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">loopback_mode</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">CAN回环模式使用</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">24</td>
+<td rowspan="4" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">cortex_m4</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">bit_band</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">位带操作进行GPIO翻转和SRAM读写</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">25</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">cmsis_dsp</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">DSP使用</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">26</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">fpu</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">使用硬件FPU进行函数运算</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">27</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">systick_interrupt</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">演示systick定时器中断方式</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">28</td>
+<td rowspan="1" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">crc</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">calculation</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">使用硬件CRC进行CRC计算</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">29</td>
+<td rowspan="3" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">crm</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">clock_failure_detection</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">外部时钟失效检测并系统时钟拯救</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">30</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">pll_parameter_calculate</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">以目标时钟自动计算PLL参数并配置</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">31</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">sysclk_switch</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">系统时钟切换</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">32</td>
+<td rowspan="5" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">dac</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">double_mode_dma_sinewave</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">使用DMA双路输出正弦波</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">33</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">double_mode_dma_squarewave</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">使用DMA双路输出方波</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">34</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">one_dac_dma_escalator</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">使用DMA单路输出阶梯波</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">35</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">one_dac_noisewave</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">单路输出噪声</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">36</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">two_dac_trianglewave</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">双路输出三角波</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">37</td>
+<td rowspan="1" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">debug</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">tmr1</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">调试TMR1定时器计数</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">38</td>
+<td rowspan="4" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">dma</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">dmamux_data_to_gpio</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">DMA将数据从内存传输到GPIO</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">39</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">dmamux_genertor_exint</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">DMA请求生成器示例</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">40</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">dmamux_synchronization_exint</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">DMA请同步模块示例</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">41</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">flash_to_sram</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">使用DMA将数据从flash传输到SRAM</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">42</td>
+<td rowspan="2" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">dvp</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">ov2640_capture</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">ov2640摄像头数据捕获DVP示例</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">43</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">ov5640_capture</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">ov5640摄像头数据捕获DVP示例</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">44</td>
+<td rowspan="7" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">edma</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">burst_mode</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">EDMA突发传输示例</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">45</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">dmamux_genertor_exint</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">DMA请求生成器示例</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">46</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">dmamux_synchronization_exint</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">DMA请同步模块示例</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">47</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">flash_to_sram</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">使用DMA将数据从flash传输到SRAM</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">48</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">i2s_halfduplex_edma_doublebuffer</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">EDMA双缓存示例</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">49</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">link_list_mode</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">EDMA可配置链传输示例</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">50</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">two_dimension_mode</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">EDMA二维传输示例</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">51</td>
+<td rowspan="8" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">emac</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">dns_client</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">解析域名地址为IP地址</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">52</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">http_server</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">提供网页服务器控制芯片</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">53</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">iperf</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">网络效能评估工具</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">54</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">mqtt_client</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">mqtt客户端</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">55</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">tcp_client</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">向TCP服务器发送讯息</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">56</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">tcp_server</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">等待TCP客户端发出请求</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">57</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">telnet</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">提供TELNET协议示例</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">58</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">wake_on_lan</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">远程唤醒芯片</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">59</td>
+<td rowspan="6" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">ertc</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">bpr_domain</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">电池供电域数据寄存器使用</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">60</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">calendar</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">日历、闹钟功能</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">61</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">lick_calibration</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">LICK校准</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">62</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">tamper</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">入侵检测功能</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">63</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">time_stamp</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">时间戳功能</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">64</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">wakeup_timer</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">唤醒定时器功能</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">65</td>
+<td rowspan="2" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">exint</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">exint_config</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">EXINT的基础配置</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">66</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">exint_software_trigger</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">EXINT的软件触发</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">67</td>
+<td rowspan="1" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">flash</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">flash_write_read</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">内部flash读写操作</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">68</td>
+<td rowspan="3" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">gpio</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">io_toggle</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">演示IO翻转</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">69</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">led_toggle</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">演示LED翻转</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">70</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">swjtag_mux</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">swjtag调试接口复用为其他功能</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">71</td>
+<td rowspan="6" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">i2c</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">communication_dma</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">I2C使用DMA模式通信</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">72</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">communication_int</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">I2C使用中断模式通信</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">73</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">communication_poll</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">I2C使用轮询模式通信</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">74</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">communication_smbus</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">SMbus模式通信</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">75</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">eeprom</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">I2C和EEPROM通信</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">76</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">memory_write</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">I2C和内存设备通信</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">77</td>
+<td rowspan="4" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">i2s</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">fullduplex_dma</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">I2S使用DMA进行全双工通讯</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">78</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">halfduplex_dma</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">I2S使用DMA进行半双工通讯</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">79</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">halfduplex_interrupt</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">I2S使用中断进行半双工通讯</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">80</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">spii2s_switch_halfduplex_polling</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">SPI_I2S在半双工轮询条件下的模式切换</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">81</td>
+<td rowspan="1" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">irtmr</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">irtmr_output</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">红外定时器输出</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">82</td>
+<td rowspan="9" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">pwc</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">deepsleep_ertc_alarm</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">PWC使用ERTC闹钟唤醒深度睡眠模式</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">83</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">deepsleep_ertc_tamper</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">PWC使用ERTC入侵检测唤醒深度睡眠模式</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">84</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">deepsleep_ertc_wakeup</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">PWC使用ERTC唤醒定时器唤醒深度睡眠模式</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">85</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">ldo_set</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">PWC设置LDO输出电压</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">86</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">power_voltage_monitor</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">PWC使用电压监测器</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">87</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">sleep_tmr2</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">PWC使用TMR2唤醒睡眠模式</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">88</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">sleep_usart1</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">PWC使用USART1唤醒睡眠模式</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">89</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">standby_ertc_alarm</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">PWC使用ERTC闹钟唤醒待机模式</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">90</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">standby_wakeup_pin</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">PWC使用待机唤醒管脚唤醒待机模式</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">91</td>
+<td rowspan="9" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">qspi</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">command_port_using_dma</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">QSPI使用命令端口去读写装置, 数据传输时使用DMA模式</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">92</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">command_port_using_dma_and_pem</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">QSPI使用命令端口去读写装置, 数据传输时使用DMA模式, 使用装置支持的连续读取加速功能</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">93</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">command_port_using_dma_qpi_mode</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">QSPI使用命令端口去读写装置, 数据传输时使用DMA模式，QSPI和装置都使用QPI模式</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">94</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">command_port_using_interrupt</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">QSPI使用命令端口去读写装置, 数据传输时使用PIO模式, QSPI中断的使用。</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">95</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">command_port_using_polling</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">QSPI使用命令端口去读写装置, 数据传输时使用PIO模式。WIP使用HW方式轮询</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">96</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">command_port_using_rdsr_sw</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">QSPI使用命令端口去读写装置, 数据传输时使用PIO模式。WIP使用SW方式轮询</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">97</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">run_in_qspi_flash</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">QSPI XIP模式示例代码在flash上运行</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">98</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">xip_port_read_flash</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">QSPI XIP模式读flash</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">99</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">xip_port_read_write_sram</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">QSPI XIP模式读写sram</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">100</td>
+<td rowspan="1" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">scfg</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">mem_map_sel</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">选择映射到0地址的存储区块</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">101</td>
+<td rowspan="3" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">sdio</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">emmc_card</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">eMMC卡的识别/读写操作</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">102</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">sdio_fatfs</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">基于SDIO移植应用FatFs文件系统</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">103</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">sd_mmc_card</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">SD或MMC卡的识别/读写操作</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">104</td>
+<td rowspan="9" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">spi</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">crc_transfer_polling</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">SPI使用轮询进行CRC传输</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">105</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">fullduplex_dma</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">SPI使用DMA进行全双工通讯</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">106</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">fullduplex_polling</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">SPI使用轮询进行全双工通讯</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">107</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">halfduplex_dma</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">SPI使用DMA进行半双工通讯</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">108</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">halfduplex_interrupt</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">SPI使用中断进行半双工通讯</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">109</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">halfduplex_transceiver_switch</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">SPI半双工下的收发模式切换</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">110</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">only_receive_mode_polling</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">SPI使用轮训进行单线单向只收</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">111</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">ti_fullduplex_dma</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">SPI在TI模式下使用DMA进行全双工通讯</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">112</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">w25q_flash</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">SPI与W25Qxx Flash通讯</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">113</td>
+<td rowspan="25" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">tmr</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">6_steps</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">演示如何配置六步方波</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">114</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">7_pwm_output</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">演示如何配置TMR1产生7路PWM输出</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">115</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">cascade_synchro</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">实现3个TMR的串联同步</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">116</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">complementary_signals</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">使用TMR1实现互补信号输出</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">117</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">dma</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">使用TMR1 overflow事件产生DMA请求</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">118</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">dma_burst</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">演示如何使用定时器DMA burst功能</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">119</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">encoder_tmr2</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">演示定时器编码器接口模式</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">120</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">external_clock</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">演示如何使用外部时钟模式</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">121</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">hall_xor_tmr2</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">演示定时器输入异或功能</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">122</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">hang_mode</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">演示如何使用挂起模式</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">123</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">input_capture</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">演示输入捕获功能</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">124</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">oc_high</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">使用输出控制High模式</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">125</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">oc_low</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">使用输出控制Low模式</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">126</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">oc_toggle_tmr3</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">使用TMR3输出控制Toggle模式</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">127</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">oc_toggle_tmr9</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">使用TMR9输出控制Toggle模式</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">128</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">one_cycle</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">使用单周期模式</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">129</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">parallel_synchro</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">实现3个TMR的并联同步</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">130</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">pwm_input</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">演示PWM输入捕获功能</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">131</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">pwm_input_dma</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">使用DMA的PWM输入捕获功能</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">132</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">pwm_output_simulate</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">演示模拟PWM输出功能</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">133</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">pwm_output_tmr10</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">演示TMR10的PWM输出</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">134</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">pwm_output_tmr3</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">演示TMR3的PWM输出</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">135</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">timer_base</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">演示定时器计数基本功能</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">136</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">tmr1_synchro</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">演示TMR1的同步功能</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">137</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">tmr2_32bit</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">使用32bit定时器</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">138</td>
+<td rowspan="14" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">usart</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">half_duplex</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">使用单线半双工收发</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">139</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">hw_flow_control</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">使用硬件流控通信</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">140</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">idle_detection</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">空闲帧中断检测</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">141</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">interrupt</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">使用中断方式收发数据</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">142</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">irda</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">红外模式通讯</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">143</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">polling</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">使用轮询方式收发数据</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">144</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">printf</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">使用串口打印字符</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">145</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">receiver_mute</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">收到匹配ID退出接收静默模式</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">146</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">rs485</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">基于AT32-Comm-EV Board的RS485通信</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">147</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">smartcard</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">智能卡应用</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">148</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">synchronous</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">通过同步模式与SPI通信</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">149</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">transfer_by_dma_interrupt</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">使用DMA中断方式实现数据收发</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">150</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">transfer_by_dma_polling</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">使用DMA轮询方式实现数据收发</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">151</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">tx_rx_swap</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">tx/rx管脚位置互换</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">152</td>
+<td rowspan="15" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">usb_device</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">audio</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">USB音频实现speaker和microphone</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">153</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">composite_audio_hid</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">实现音频和HID复合设备</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">154</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">composite_vcp_keyboard</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">实现虚拟串口和键盘复合设备</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">155</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">composite_vcp_msc</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">实现虚拟串口和mass storage复合设备</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">156</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">custom_hid</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">实现USB自定义HID</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">157</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">keyboard</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">USB键盘设备</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">158</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">mouse</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">USB鼠标设备</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">159</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">msc</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">使用内部flash实现mass storage设备</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">160</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">otg1_host_otg2_device_demo</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">1Host和1Device双OTG演示</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">161</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">printer</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">USB打印机设备</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">162</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">two_otg_device_demo</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">2Device双OTG演示</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">163</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">vcp_loopback</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">USB虚拟串口设备</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">164</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">virtual_comport</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">USB转串口</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">165</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">virtual_msc_iap</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">利用虚拟mass storage实现IAP升级功能</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">166</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">winusb</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">USB winusb驱动示例</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">167</td>
+<td rowspan="4" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">usb_host</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">cdc_demo</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">CDC主机</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">168</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">hid_demo</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">HID主机支持mouse和keyboard</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">169</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">msc_only_fat32</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">mass storage 主机</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">170</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">two_otg_host_demo</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">2Host双OTG演示</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">171</td>
+<td rowspan="2" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">wdt</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">wdt_reset</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">看门狗使用</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">172</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">wdt_standby</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">在低功耗模式下使用看门狗</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">173</td>
+<td rowspan="1" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">wwdt</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">wwdt_reset</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">窗口看门狗使用</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">174</td>
+<td rowspan="9" style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">xmc</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">lcd_8bit</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">驱动8080并口LCD</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">175</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">lcd_touch_16bit</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">驱动16位并口LCD</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">176</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">nand_flash</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">NAND FLASH储存器读写访问</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">177</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">nor_flash</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">NOR FLASH储存器读写访问</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">178</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">pc_card</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">PC Card存储器读写访问</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">179</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">psram</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">PSRAM存储器读写访问</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">180</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">sdram_basic</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">SDRAM基本读写访问</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">181</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">sdram_dma</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">SDRAM DMA方式读写访问</td>
+</tr>
+<tr>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:center;font:font-size:11.0pt;font-family:仿宋;color:black">182</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">sram</td>
+<td style="border:solid windowtext 1.0pt;padding:0cm 5.4pt 0cm 5.4pt;text-align:left;font:font-size:11.0pt;font-family:仿宋;color:black">SRAM储存器读写访问</td>
+</tr>
+</table>
+</body></html>

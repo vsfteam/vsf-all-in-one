@@ -1,0 +1,88 @@
+/**
+  **************************************************************************
+  * @file     main.c
+  * @brief    main program
+  **************************************************************************
+  *
+  * Copyright (c) 2025, Artery Technology, All rights reserved.
+  * SPDX-License-Identifier: BSD-3-Clause
+  *
+  **************************************************************************
+  */
+
+#include "at32f435_437_board.h"
+#include "at32f435_437_clock.h"
+
+/** @addtogroup AT32F437_periph_examples
+  * @{
+  */
+
+/** @addtogroup 437_TMR_timer_base TMR_timer_base
+  * @{
+  */
+
+crm_clocks_freq_type crm_clocks_freq_struct = {0};
+
+/**
+  * @brief  main function.
+  * @param  none
+  * @retval none
+  */
+int main(void)
+{
+  system_clock_config();
+
+  at32_board_init();
+
+  /* get system clock */
+  crm_clocks_freq_get(&crm_clocks_freq_struct);
+
+  /* turn led2/led3/led4 on */
+  at32_led_on(LED2);
+  at32_led_on(LED3);
+  at32_led_on(LED4);
+
+  /* enable tmr1 clock */
+  crm_periph_clock_enable(CRM_TMR1_PERIPH_CLOCK, TRUE);
+
+  /* tmr1 configuration */
+  /* time base configuration */
+  tmr_base_init(TMR1, 9999, (crm_clocks_freq_struct.apb2_freq * 2 / 10000) - 1);
+  tmr_cnt_dir_set(TMR1, TMR_COUNT_UP);
+
+  /* overflow interrupt enable */
+  tmr_interrupt_enable(TMR1, TMR_OVF_INT, TRUE);
+
+  /* tmr1 hall interrupt nvic init */
+  nvic_priority_group_config(NVIC_PRIORITY_GROUP_4);
+  nvic_irq_enable(TMR1_OVF_TMR10_IRQn, 1, 0);
+
+  /* enable tmr1 */
+  tmr_counter_enable(TMR1, TRUE);
+
+  while(1)
+  {}
+}
+
+/**
+  * @brief  this function handles timer1 overflow handler.
+  * @param  none
+  * @retval none
+  */
+void TMR1_OVF_TMR10_IRQHandler(void)
+{
+  if(tmr_interrupt_flag_get(TMR1, TMR_OVF_FLAG) == SET)
+  {
+    /* add user code... */
+    at32_led_toggle(LED3);
+    tmr_flag_clear(TMR1, TMR_OVF_FLAG);
+  }
+}
+
+/**
+  * @}
+  */
+
+/**
+  * @}
+  */

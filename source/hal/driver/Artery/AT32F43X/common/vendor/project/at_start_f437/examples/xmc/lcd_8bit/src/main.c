@@ -1,0 +1,64 @@
+/**
+  **************************************************************************
+  * @file     main.c
+  * @brief    main program
+  **************************************************************************
+  *
+  * Copyright (c) 2025, Artery Technology, All rights reserved.
+  * SPDX-License-Identifier: BSD-3-Clause
+  *
+  **************************************************************************
+  */
+
+#include "at32f435_437_board.h"
+#include "at32f435_437_clock.h"
+#include "xmc_lcd.h"
+
+/** @addtogroup AT32F437_periph_examples
+  * @{
+  */
+
+/** @addtogroup 437_XMC_lcd_8bit XMC_lcd_8bit
+  * @{
+  */
+
+uint16_t point_color;
+
+/**
+  * @brief  main function.
+  * @param  none
+  * @retval none
+  */
+int main(void)
+{
+  system_clock_config();
+
+  at32_board_init();
+
+  /* turn led2/led3/led4 on */
+  at32_led_on(LED2);
+  at32_led_on(LED3);
+  at32_led_on(LED4);
+
+  /* configures xmc&lcd */
+  lcd_init();
+
+  /* clear the lcd */
+  point_color = WHITE;
+  lcd_clear(point_color);
+
+  while(1)
+  {
+    /* display number on lcd */
+    lcd_display_number();
+  }
+}
+
+/**
+  * @}
+  */
+
+/**
+  * @}
+  */
+
